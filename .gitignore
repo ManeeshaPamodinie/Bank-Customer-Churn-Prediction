@@ -1,0 +1,13 @@
+# Python virtual environments & caches
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Auto-generated ML artifact
+backend/artifacts/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
